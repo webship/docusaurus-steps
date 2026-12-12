@@ -538,6 +538,10 @@ author pages beyond their posts; the mobile table of contents ("On this page");
 versions of the docs per plugin instance (several docs plugins); the
 `<BrowserOnly>` and `<Translate>` components of a site's own pages.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT
