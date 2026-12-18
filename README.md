@@ -2,6 +2,10 @@
 
 # docusaurus-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/docusaurus-steps) · [GitHub](https://github.com/webship/docusaurus-steps) · [Issues](https://github.com/webship/docusaurus-steps/issues) · [Releases](https://github.com/webship/docusaurus-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/docusaurus-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Cucumber step definitions for testing documentation sites built with
 Docusaurus, with [webship-js](https://webship.co/docs/webship-js/2.0.x), a BDD
 browser automation harness built on Playwright and Cucumber-js.
@@ -197,8 +201,12 @@ Not tested: the framework's own tests (it has its own); the development server b
 ## Install
 
 ```bash
-npm install --save-dev @webship-js/docusaurus-steps
+npm install --save-dev webship-js @webship-js/docusaurus-steps
 ```
+
+Then add its steps to `cucumber.js`, after those of webship-js, as in [From nothing to a green run](#from-nothing-to-a-green-run).
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-docusaurus`](https://webship.co/docs/webship-workspace/1.0.x/plugins/docusaurus) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-docusaurus#install).
 
 ## Quick start
 
@@ -347,6 +355,10 @@ this pack is ambiguous with webship-js or with the Diffy pack.
   highlight "Long pages", but it highlights "Notes and warnings".` with a hint
   on where to look; a request the browser cut (the network of the machine
   changed) says so instead of blaming the scenario.
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## Accounts
 
